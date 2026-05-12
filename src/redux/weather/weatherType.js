@@ -1,0 +1,10 @@
+export const send_weather_request="send weather request"
+export const receive_weather_response="receive weather response"
+export const receive_weather_error="receive weather error"
+export const FORECAST_LOADING="FORECAST_LOADING"
+export const FORECAST_SUCCESS="FORECAST_SUCCESS"
+export const FORECAST_ERROR="FORECAST_ERROR"
+export const DAILY_LOADING="DAILY_LOADING"
+export const DAILY_SUCCESS="DAILY_SUCCESS"
+export const DAILY_ERROR="DAILY_ERROR"
+

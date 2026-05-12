@@ -1,0 +1,62 @@
+.night {
+  background: linear-gradient(270deg, #34396b, #172f63, #20223b, #36393d);
+  color: white;
+}
+
+.sunset {
+  background: linear-gradient(270deg, #FFD700, #FF8C42, #E63946, #2C3E50);
+  color: white;
+
+
+}
+
+.sun {
+  background: linear-gradient(270deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+
+  .app-bg-glass {
+    background: linear-gradient(135deg, rgba(190, 190, 190, 0.233), rgba(255, 255, 255, 0.02));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.151);
+
+  }
+
+}
+
+.cold {
+  background: linear-gradient(270deg, #424a61, #4b5581, #5363c4, #2556a5);
+  color: white;
+}
+
+.fog {
+  background: linear-gradient(270deg, #586077, #5d5c8a, #7a7f94, #555e6e);
+  color: white;
+}
+
+.hot {
+  background: linear-gradient(270deg, #ff6c52, #db6516, #db8c16, #eed7a6);
+
+}
+
+.night input::placeholder,
+.cold input::placeholder,
+.sunset input::placeholder,
+.fog input::placeholder {
+  color: white;
+  opacity: 20%;
+}
+
+.night input,
+.cold input,
+.sunset input,
+.fog input {
+  color: white;
+
+}
+
+.night button,
+.cold button,
+.sunset button,
+.fog button {
+  color: white;
+
+}
